@@ -1,0 +1,5 @@
+table_name,source_file,bronze_file,batch_id,source_sha256,loaded_at_utc,source_rows,bronze_rows
+items,items.csv,bronze_items.csv,15a8a830d5592eec,15a8a830d5592eeccc735cb21705dc48b4787d3c4f30071a656c6f4fb64eb65e,2026-12-09T14:20:48.722023+00:00,1200,1200
+loans,loans.csv,bronze_loans.csv,91720f28c77bc149,91720f28c77bc14964ff69947bda65b710dfe7399f22ebd3ce8787ad6ef3ffcc,2026-12-09T14:20:48.758306+00:00,6060,6060
+members,members.csv,bronze_members.csv,5922f6351afe9f20,5922f6351afe9f209ca119df95dcff929f5a8cc1c426865e353db51e6941f4cd,2026-12-09T14:20:48.767209+00:00,832,832
+branches,branches.csv,bronze_branches.csv,1d3defb624f8e9c5,1d3defb624f8e9c514790097e35a2a9319bb0b9ca3135b4d191a8bbed9b83951,2026-12-09T14:20:48.769964+00:00,8,8
