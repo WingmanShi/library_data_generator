@@ -1,0 +1,9 @@
+branch_id,branch_name,area,opened_year,_source_file,_batch_id
+B01,Abbeygate,North,1962,branches.csv,1d3defb624f8e9c5
+B02,Brookfield,North,1974,branches.csv,1d3defb624f8e9c5
+B03,Castlemere,East,1988,branches.csv,1d3defb624f8e9c5
+B04,Dunmore,East,1995,branches.csv,1d3defb624f8e9c5
+B05,Elmstead,South,1971,branches.csv,1d3defb624f8e9c5
+B06,Fairholme,South,2003,branches.csv,1d3defb624f8e9c5
+B07,Greystone,West,1958,branches.csv,1d3defb624f8e9c5
+B08,Harlow Green,West,2011,branches.csv,1d3defb624f8e9c5
