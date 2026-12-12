@@ -95,7 +95,58 @@ Preserve the original Bronze data. Identify unmatched item references during Sil
 - Confirmed the Silver dataset contains 1,200 rows and 8 columns.
 - Saved and verified `data/silver/silver_items.csv`.
 
-## Next Steps
-- Commit the Silver items work and CSV to GitHub.
-- Continue Silver-layer cleaning and validation for loans, members and branches.
-- Record validation results and any data-quality issues in the project log.
+## Gold Layer
+
+- Created the Gold layer by transforming the cleaned Silver datasets into analytical tables.
+- Generated five Gold output tables for reporting and dashboard analysis:
+  - `gold_loan_detail.csv` – 6,000 loan records, including member, item and branch information, quality flags and return status.
+  - `gold_monthly_branch_performance.csv` – 722 records summarising monthly borrowing by branch, item type and category.
+  - `gold_member_borrowing_analysis.csv` – 6 records summarising borrowing by member age band and membership type.
+  - `gold_loan_return_performance.csv` – 287 records summarising return performance and fine information.
+  - `gold_data_quality_summary.csv` – 8 records summarising data quality issues and validation results.
+- Retained all 6,000 loan records in the Gold detail table, including records requiring investigation.
+- Excluded loans marked `Requires investigation` from the main performance KPIs while retaining them for data quality reporting.
+- Calculated overdue performance using eligible returned loans with valid loan, due and return dates.
+- Included valid fine records in fine-related analysis without treating missing or invalid fine values as zero.
+- Reconciled Gold summary tables against the eligible records in the Gold loan detail table.
+- Exported the five Gold tables as CSV files for further analysis and visualisation in Tableau.
+
+## Pipeline Testing and Validation
+
+The following tests were carried out in the Colab notebook after the Bronze, Silver and Gold pipeline was implemented.
+
+### Test Results
+
+| Test | Description | Expected Result | Actual Result | Status |
+|---|---|---|---|---|
+| Test 1 | Clean pipeline execution | All pipeline layers run and Gold files are generated. | Pipeline completed without errors and all five Gold CSV files were generated. | Pass |
+| Test 2 | Pipeline rerun | Re-running the pipeline should not increase the output row counts. | The pipeline ran again successfully with the same Gold row counts. Full content-hash comparison was not included in this test. | Pass |
+| Test 3 | Gold table uniqueness | Primary keys and expected table grains should be unique. | Gold loan detail contained 6,000 unique loan IDs. Duplicate groups in the monthly, member and return summary tables were all zero. | Pass |
+| Test 4 | Layer and data quality checks | Bronze, Silver and Gold counts and quality summaries should be consistent. | Bronze contained 6,060 loan records, while Silver and Gold each contained 6,000. Loan quality counts and unmatched-reference record counts were checked and reconciled. | Partial |
+| Test 5 | KPI eligibility and overdue calculation | Main KPIs should exclude loans marked Requires investigation. | 5,889 eligible loans, 5,646 eligible returned loans and 916 overdue loans were identified. The overdue rate was 16.22%. There were 5,132 valid fine records among eligible loans. | Pass |
+| Test 6 | Return performance reconciliation | Return summary totals should match the eligible records in Gold loan detail. | Returned loans: 5,646; overdue loans: 916; valid fine records: 5,132. All matched. | Pass |
+| Test 7 | Monthly branch performance reconciliation | Monthly summary loan totals should match eligible Gold loan detail records. | Both totals were 5,889. | Pass |
+| Test 8 | Member borrowing reconciliation | Member summary loan totals should match eligible Gold loan detail records. | Both totals were 5,889. | Pass |
+| Test 9 | Data quality summary reconciliation | Quality summary counts should match the quality flags and reference checks in Gold loan detail. | Loan quality, fine quality and unmatched member/item reference counts were checked and reconciled. | Pass |
+| Test 10 | Content-based idempotency check | Hashes of all five Gold tables should remain identical after a fresh pipeline rerun. | Baseline hashes were captured, but the post-rerun hash comparison has not yet been confirmed. | Pending |
+
+### Key Validation Results
+
+- Bronze loans: 6,060 records.
+- Silver loans: 6,000 records.
+- Gold loan detail: 6,000 records with 6,000 unique loan IDs.
+- Loan quality: 5,889 Valid and 111 Requires investigation.
+- Fine quality: 5,226 Valid, 765 Missing, 6 Negative amount and 3 Above expected limit.
+- Unmatched member references: 60 affected loan records.
+- Unmatched item references: 30 affected loan records.
+- Gold output tables were reconciled against the eligible loan records in the detail table.
+
+### Notes and Limitations
+
+- Test 2 confirmed consistent row counts on a repeated run, but did not prove that every output value remained identical.
+- Test 4 is marked Partial because the checks covered the main layer counts and quality results, rather than every possible validation condition.
+- Test 10 remains Pending until the post-rerun SHA256 hashes are compared with the captured baseline hashes.
+- Loans marked Requires investigation are retained in Gold detail but excluded from the main performance KPIs.
+- Missing return dates represent loans with an unknown return outcome and are not automatically treated as overdue.
+
+### Updated Next
