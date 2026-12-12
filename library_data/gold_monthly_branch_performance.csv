@@ -1,0 +1,723 @@
+loan_month,branch_name,item_type,category,total_loans
+2025-01,Abbeygate,Audiobook,Fiction,8
+2025-01,Abbeygate,Audiobook,Non-fiction,3
+2025-01,Abbeygate,Book,Children,11
+2025-01,Abbeygate,Book,Fiction,22
+2025-01,Abbeygate,Book,Non-fiction,17
+2025-01,Abbeygate,Book,Reference,8
+2025-01,Abbeygate,DVD,Children,3
+2025-01,Abbeygate,DVD,Film,17
+2025-01,Brookfield,Audiobook,Non-fiction,2
+2025-01,Brookfield,Book,Children,8
+2025-01,Brookfield,Book,Fiction,15
+2025-01,Brookfield,Book,Non-fiction,11
+2025-01,Brookfield,Book,Reference,5
+2025-01,Brookfield,DVD,Film,9
+2025-01,Castlemere,Audiobook,Fiction,2
+2025-01,Castlemere,Book,Children,10
+2025-01,Castlemere,Book,Fiction,20
+2025-01,Castlemere,Book,Non-fiction,17
+2025-01,Castlemere,Book,Reference,11
+2025-01,Castlemere,DVD,Children,3
+2025-01,Castlemere,DVD,Film,15
+2025-01,Dunmore,Audiobook,Fiction,5
+2025-01,Dunmore,Audiobook,Non-fiction,2
+2025-01,Dunmore,Book,Children,8
+2025-01,Dunmore,Book,Fiction,14
+2025-01,Dunmore,Book,Non-fiction,7
+2025-01,Dunmore,Book,Reference,2
+2025-01,Dunmore,DVD,Children,1
+2025-01,Dunmore,DVD,Film,6
+2025-01,Elmstead,Audiobook,Fiction,7
+2025-01,Elmstead,Audiobook,Non-fiction,2
+2025-01,Elmstead,Book,Children,11
+2025-01,Elmstead,Book,Fiction,15
+2025-01,Elmstead,Book,Non-fiction,13
+2025-01,Elmstead,Book,Reference,3
+2025-01,Elmstead,DVD,Children,2
+2025-01,Elmstead,DVD,Film,17
+2025-01,Fairholme,Audiobook,Fiction,2
+2025-01,Fairholme,Audiobook,Non-fiction,2
+2025-01,Fairholme,Book,Children,8
+2025-01,Fairholme,Book,Fiction,12
+2025-01,Fairholme,Book,Non-fiction,14
+2025-01,Fairholme,Book,Reference,8
+2025-01,Fairholme,DVD,Children,1
+2025-01,Fairholme,DVD,Film,8
+2025-01,Greystone,Audiobook,Fiction,2
+2025-01,Greystone,Book,Children,13
+2025-01,Greystone,Book,Fiction,23
+2025-01,Greystone,Book,Non-fiction,15
+2025-01,Greystone,Book,Reference,6
+2025-01,Greystone,DVD,Film,11
+2025-01,Harlow Green,Audiobook,Fiction,4
+2025-01,Harlow Green,Audiobook,Non-fiction,1
+2025-01,Harlow Green,Book,Children,7
+2025-01,Harlow Green,Book,Fiction,9
+2025-01,Harlow Green,Book,Non-fiction,7
+2025-01,Harlow Green,Book,Reference,2
+2025-01,Harlow Green,DVD,Film,9
+2025-02,Abbeygate,Audiobook,Fiction,4
+2025-02,Abbeygate,Audiobook,Non-fiction,4
+2025-02,Abbeygate,Book,Children,7
+2025-02,Abbeygate,Book,Fiction,27
+2025-02,Abbeygate,Book,Non-fiction,19
+2025-02,Abbeygate,Book,Reference,9
+2025-02,Abbeygate,DVD,Children,3
+2025-02,Abbeygate,DVD,Film,9
+2025-02,Brookfield,Audiobook,Fiction,2
+2025-02,Brookfield,Audiobook,Non-fiction,2
+2025-02,Brookfield,Book,Children,4
+2025-02,Brookfield,Book,Fiction,9
+2025-02,Brookfield,Book,Non-fiction,2
+2025-02,Brookfield,Book,Reference,5
+2025-02,Brookfield,DVD,Children,3
+2025-02,Brookfield,DVD,Film,8
+2025-02,Castlemere,Audiobook,Fiction,9
+2025-02,Castlemere,Audiobook,Non-fiction,4
+2025-02,Castlemere,Book,Children,13
+2025-02,Castlemere,Book,Fiction,23
+2025-02,Castlemere,Book,Non-fiction,10
+2025-02,Castlemere,Book,Reference,3
+2025-02,Castlemere,DVD,Children,2
+2025-02,Castlemere,DVD,Film,11
+2025-02,Dunmore,Audiobook,Fiction,1
+2025-02,Dunmore,Audiobook,Non-fiction,1
+2025-02,Dunmore,Book,Children,2
+2025-02,Dunmore,Book,Fiction,18
+2025-02,Dunmore,Book,Non-fiction,6
+2025-02,Dunmore,Book,Reference,4
+2025-02,Dunmore,DVD,Film,7
+2025-02,Elmstead,Audiobook,Fiction,5
+2025-02,Elmstead,Audiobook,Non-fiction,1
+2025-02,Elmstead,Book,Children,8
+2025-02,Elmstead,Book,Fiction,26
+2025-02,Elmstead,Book,Non-fiction,9
+2025-02,Elmstead,Book,Reference,4
+2025-02,Elmstead,DVD,Film,12
+2025-02,Fairholme,Audiobook,Fiction,3
+2025-02,Fairholme,Audiobook,Non-fiction,2
+2025-02,Fairholme,Book,Children,2
+2025-02,Fairholme,Book,Fiction,8
+2025-02,Fairholme,Book,Non-fiction,18
+2025-02,Fairholme,Book,Reference,2
+2025-02,Fairholme,DVD,Children,3
+2025-02,Fairholme,DVD,Film,5
+2025-02,Greystone,Audiobook,Fiction,5
+2025-02,Greystone,Audiobook,Non-fiction,2
+2025-02,Greystone,Book,Children,2
+2025-02,Greystone,Book,Fiction,18
+2025-02,Greystone,Book,Non-fiction,18
+2025-02,Greystone,Book,Reference,3
+2025-02,Greystone,DVD,Film,13
+2025-02,Harlow Green,Audiobook,Fiction,2
+2025-02,Harlow Green,Book,Children,7
+2025-02,Harlow Green,Book,Fiction,7
+2025-02,Harlow Green,Book,Non-fiction,4
+2025-02,Harlow Green,Book,Reference,3
+2025-02,Harlow Green,DVD,Film,2
+2025-03,Abbeygate,Audiobook,Fiction,1
+2025-03,Abbeygate,Audiobook,Non-fiction,4
+2025-03,Abbeygate,Book,Children,20
+2025-03,Abbeygate,Book,Fiction,23
+2025-03,Abbeygate,Book,Non-fiction,29
+2025-03,Abbeygate,Book,Reference,6
+2025-03,Abbeygate,DVD,Film,18
+2025-03,Brookfield,Audiobook,Fiction,5
+2025-03,Brookfield,Audiobook,Non-fiction,2
+2025-03,Brookfield,Book,Children,6
+2025-03,Brookfield,Book,Fiction,10
+2025-03,Brookfield,Book,Non-fiction,15
+2025-03,Brookfield,Book,Reference,6
+2025-03,Brookfield,DVD,Children,6
+2025-03,Brookfield,DVD,Film,9
+2025-03,Castlemere,Audiobook,Fiction,10
+2025-03,Castlemere,Audiobook,Non-fiction,1
+2025-03,Castlemere,Book,Children,14
+2025-03,Castlemere,Book,Fiction,25
+2025-03,Castlemere,Book,Non-fiction,16
+2025-03,Castlemere,Book,Reference,7
+2025-03,Castlemere,DVD,Film,10
+2025-03,Dunmore,Audiobook,Fiction,1
+2025-03,Dunmore,Book,Children,2
+2025-03,Dunmore,Book,Fiction,7
+2025-03,Dunmore,Book,Non-fiction,11
+2025-03,Dunmore,Book,Reference,1
+2025-03,Dunmore,DVD,Children,3
+2025-03,Dunmore,DVD,Film,3
+2025-03,Elmstead,Audiobook,Fiction,4
+2025-03,Elmstead,Audiobook,Non-fiction,2
+2025-03,Elmstead,Book,Children,12
+2025-03,Elmstead,Book,Fiction,23
+2025-03,Elmstead,Book,Non-fiction,14
+2025-03,Elmstead,Book,Reference,3
+2025-03,Elmstead,DVD,Children,4
+2025-03,Elmstead,DVD,Film,5
+2025-03,Fairholme,Audiobook,Fiction,2
+2025-03,Fairholme,Audiobook,Non-fiction,1
+2025-03,Fairholme,Book,Children,4
+2025-03,Fairholme,Book,Fiction,14
+2025-03,Fairholme,Book,Non-fiction,10
+2025-03,Fairholme,Book,Reference,5
+2025-03,Fairholme,DVD,Children,1
+2025-03,Fairholme,DVD,Film,13
+2025-03,Greystone,Audiobook,Fiction,3
+2025-03,Greystone,Audiobook,Non-fiction,5
+2025-03,Greystone,Book,Children,2
+2025-03,Greystone,Book,Fiction,14
+2025-03,Greystone,Book,Non-fiction,16
+2025-03,Greystone,Book,Reference,3
+2025-03,Greystone,DVD,Children,1
+2025-03,Greystone,DVD,Film,14
+2025-03,Harlow Green,Audiobook,Fiction,4
+2025-03,Harlow Green,Book,Children,3
+2025-03,Harlow Green,Book,Fiction,6
+2025-03,Harlow Green,Book,Non-fiction,10
+2025-03,Harlow Green,Book,Reference,5
+2025-03,Harlow Green,DVD,Children,1
+2025-03,Harlow Green,DVD,Film,6
+2025-04,Abbeygate,Audiobook,Fiction,9
+2025-04,Abbeygate,Audiobook,Non-fiction,4
+2025-04,Abbeygate,Book,Children,7
+2025-04,Abbeygate,Book,Fiction,28
+2025-04,Abbeygate,Book,Non-fiction,16
+2025-04,Abbeygate,Book,Reference,8
+2025-04,Abbeygate,DVD,Children,2
+2025-04,Abbeygate,DVD,Film,12
+2025-04,Brookfield,Audiobook,Fiction,5
+2025-04,Brookfield,Audiobook,Non-fiction,3
+2025-04,Brookfield,Book,Children,7
+2025-04,Brookfield,Book,Fiction,7
+2025-04,Brookfield,Book,Non-fiction,13
+2025-04,Brookfield,Book,Reference,5
+2025-04,Brookfield,DVD,Children,1
+2025-04,Brookfield,DVD,Film,11
+2025-04,Castlemere,Audiobook,Fiction,8
+2025-04,Castlemere,Audiobook,Non-fiction,3
+2025-04,Castlemere,Book,Children,12
+2025-04,Castlemere,Book,Fiction,16
+2025-04,Castlemere,Book,Non-fiction,11
+2025-04,Castlemere,Book,Reference,5
+2025-04,Castlemere,DVD,Children,3
+2025-04,Castlemere,DVD,Film,11
+2025-04,Dunmore,Audiobook,Fiction,1
+2025-04,Dunmore,Audiobook,Non-fiction,2
+2025-04,Dunmore,Book,Children,2
+2025-04,Dunmore,Book,Fiction,6
+2025-04,Dunmore,Book,Non-fiction,15
+2025-04,Dunmore,Book,Reference,3
+2025-04,Dunmore,DVD,Children,2
+2025-04,Dunmore,DVD,Film,11
+2025-04,Elmstead,Audiobook,Fiction,7
+2025-04,Elmstead,Audiobook,Non-fiction,2
+2025-04,Elmstead,Book,Children,3
+2025-04,Elmstead,Book,Fiction,13
+2025-04,Elmstead,Book,Non-fiction,11
+2025-04,Elmstead,Book,Reference,3
+2025-04,Elmstead,DVD,Children,4
+2025-04,Elmstead,DVD,Film,10
+2025-04,Fairholme,Audiobook,Fiction,3
+2025-04,Fairholme,Audiobook,Non-fiction,3
+2025-04,Fairholme,Book,Children,5
+2025-04,Fairholme,Book,Fiction,9
+2025-04,Fairholme,Book,Non-fiction,9
+2025-04,Fairholme,Book,Reference,4
+2025-04,Fairholme,DVD,Children,1
+2025-04,Fairholme,DVD,Film,11
+2025-04,Greystone,Audiobook,Fiction,3
+2025-04,Greystone,Audiobook,Non-fiction,1
+2025-04,Greystone,Book,Children,11
+2025-04,Greystone,Book,Fiction,16
+2025-04,Greystone,Book,Non-fiction,18
+2025-04,Greystone,Book,Reference,5
+2025-04,Greystone,DVD,Film,9
+2025-04,Harlow Green,Audiobook,Non-fiction,1
+2025-04,Harlow Green,Book,Children,6
+2025-04,Harlow Green,Book,Fiction,12
+2025-04,Harlow Green,Book,Non-fiction,9
+2025-04,Harlow Green,Book,Reference,2
+2025-04,Harlow Green,DVD,Children,4
+2025-04,Harlow Green,DVD,Film,9
+2025-05,Abbeygate,Audiobook,Fiction,3
+2025-05,Abbeygate,Audiobook,Non-fiction,6
+2025-05,Abbeygate,Book,Children,12
+2025-05,Abbeygate,Book,Fiction,23
+2025-05,Abbeygate,Book,Non-fiction,16
+2025-05,Abbeygate,Book,Reference,5
+2025-05,Abbeygate,DVD,Children,3
+2025-05,Abbeygate,DVD,Film,14
+2025-05,Brookfield,Audiobook,Fiction,1
+2025-05,Brookfield,Audiobook,Non-fiction,4
+2025-05,Brookfield,Book,Children,12
+2025-05,Brookfield,Book,Fiction,9
+2025-05,Brookfield,Book,Non-fiction,14
+2025-05,Brookfield,Book,Reference,3
+2025-05,Brookfield,DVD,Children,4
+2025-05,Brookfield,DVD,Film,8
+2025-05,Castlemere,Audiobook,Fiction,3
+2025-05,Castlemere,Audiobook,Non-fiction,2
+2025-05,Castlemere,Book,Children,11
+2025-05,Castlemere,Book,Fiction,18
+2025-05,Castlemere,Book,Non-fiction,17
+2025-05,Castlemere,Book,Reference,4
+2025-05,Castlemere,DVD,Children,2
+2025-05,Castlemere,DVD,Film,12
+2025-05,Dunmore,Audiobook,Fiction,1
+2025-05,Dunmore,Audiobook,Non-fiction,2
+2025-05,Dunmore,Book,Children,5
+2025-05,Dunmore,Book,Fiction,6
+2025-05,Dunmore,Book,Non-fiction,9
+2025-05,Dunmore,Book,Reference,3
+2025-05,Dunmore,DVD,Children,1
+2025-05,Dunmore,DVD,Film,9
+2025-05,Elmstead,Audiobook,Fiction,3
+2025-05,Elmstead,Audiobook,Non-fiction,3
+2025-05,Elmstead,Book,Children,13
+2025-05,Elmstead,Book,Fiction,24
+2025-05,Elmstead,Book,Non-fiction,9
+2025-05,Elmstead,Book,Reference,6
+2025-05,Elmstead,DVD,Children,1
+2025-05,Elmstead,DVD,Film,13
+2025-05,Fairholme,Audiobook,Fiction,3
+2025-05,Fairholme,Book,Children,4
+2025-05,Fairholme,Book,Fiction,19
+2025-05,Fairholme,Book,Non-fiction,14
+2025-05,Fairholme,Book,Reference,7
+2025-05,Fairholme,DVD,Children,1
+2025-05,Fairholme,DVD,Film,13
+2025-05,Greystone,Audiobook,Fiction,4
+2025-05,Greystone,Audiobook,Non-fiction,2
+2025-05,Greystone,Book,Children,5
+2025-05,Greystone,Book,Fiction,24
+2025-05,Greystone,Book,Non-fiction,17
+2025-05,Greystone,Book,Reference,2
+2025-05,Greystone,DVD,Children,1
+2025-05,Greystone,DVD,Film,9
+2025-05,Harlow Green,Audiobook,Fiction,2
+2025-05,Harlow Green,Audiobook,Non-fiction,2
+2025-05,Harlow Green,Book,Children,6
+2025-05,Harlow Green,Book,Fiction,10
+2025-05,Harlow Green,Book,Non-fiction,8
+2025-05,Harlow Green,Book,Reference,5
+2025-05,Harlow Green,DVD,Children,2
+2025-05,Harlow Green,DVD,Film,7
+2025-06,Abbeygate,Audiobook,Fiction,6
+2025-06,Abbeygate,Audiobook,Non-fiction,4
+2025-06,Abbeygate,Book,Children,14
+2025-06,Abbeygate,Book,Fiction,17
+2025-06,Abbeygate,Book,Non-fiction,21
+2025-06,Abbeygate,Book,Reference,10
+2025-06,Abbeygate,DVD,Film,15
+2025-06,Brookfield,Audiobook,Fiction,4
+2025-06,Brookfield,Audiobook,Non-fiction,3
+2025-06,Brookfield,Book,Children,9
+2025-06,Brookfield,Book,Fiction,13
+2025-06,Brookfield,Book,Non-fiction,7
+2025-06,Brookfield,Book,Reference,6
+2025-06,Brookfield,DVD,Children,4
+2025-06,Brookfield,DVD,Film,5
+2025-06,Castlemere,Audiobook,Fiction,3
+2025-06,Castlemere,Audiobook,Non-fiction,3
+2025-06,Castlemere,Book,Children,12
+2025-06,Castlemere,Book,Fiction,12
+2025-06,Castlemere,Book,Non-fiction,14
+2025-06,Castlemere,Book,Reference,6
+2025-06,Castlemere,DVD,Children,3
+2025-06,Castlemere,DVD,Film,10
+2025-06,Dunmore,Audiobook,Fiction,3
+2025-06,Dunmore,Audiobook,Non-fiction,1
+2025-06,Dunmore,Book,Children,1
+2025-06,Dunmore,Book,Fiction,15
+2025-06,Dunmore,Book,Non-fiction,8
+2025-06,Dunmore,Book,Reference,1
+2025-06,Dunmore,DVD,Film,4
+2025-06,Elmstead,Audiobook,Fiction,5
+2025-06,Elmstead,Audiobook,Non-fiction,2
+2025-06,Elmstead,Book,Children,7
+2025-06,Elmstead,Book,Fiction,19
+2025-06,Elmstead,Book,Non-fiction,17
+2025-06,Elmstead,Book,Reference,1
+2025-06,Elmstead,DVD,Children,3
+2025-06,Elmstead,DVD,Film,10
+2025-06,Fairholme,Audiobook,Fiction,1
+2025-06,Fairholme,Audiobook,Non-fiction,2
+2025-06,Fairholme,Book,Children,9
+2025-06,Fairholme,Book,Fiction,12
+2025-06,Fairholme,Book,Non-fiction,7
+2025-06,Fairholme,Book,Reference,2
+2025-06,Fairholme,DVD,Children,1
+2025-06,Fairholme,DVD,Film,8
+2025-06,Greystone,Audiobook,Fiction,4
+2025-06,Greystone,Audiobook,Non-fiction,4
+2025-06,Greystone,Book,Children,5
+2025-06,Greystone,Book,Fiction,21
+2025-06,Greystone,Book,Non-fiction,14
+2025-06,Greystone,Book,Reference,5
+2025-06,Greystone,DVD,Children,4
+2025-06,Greystone,DVD,Film,9
+2025-06,Harlow Green,Audiobook,Fiction,2
+2025-06,Harlow Green,Audiobook,Non-fiction,4
+2025-06,Harlow Green,Book,Children,9
+2025-06,Harlow Green,Book,Fiction,8
+2025-06,Harlow Green,Book,Non-fiction,4
+2025-06,Harlow Green,Book,Reference,3
+2025-06,Harlow Green,DVD,Film,6
+2025-07,Abbeygate,Audiobook,Fiction,6
+2025-07,Abbeygate,Audiobook,Non-fiction,6
+2025-07,Abbeygate,Book,Children,11
+2025-07,Abbeygate,Book,Fiction,31
+2025-07,Abbeygate,Book,Non-fiction,38
+2025-07,Abbeygate,Book,Reference,17
+2025-07,Abbeygate,DVD,Children,5
+2025-07,Abbeygate,DVD,Film,20
+2025-07,Brookfield,Audiobook,Fiction,4
+2025-07,Brookfield,Audiobook,Non-fiction,3
+2025-07,Brookfield,Book,Children,19
+2025-07,Brookfield,Book,Fiction,22
+2025-07,Brookfield,Book,Non-fiction,23
+2025-07,Brookfield,Book,Reference,5
+2025-07,Brookfield,DVD,Children,2
+2025-07,Brookfield,DVD,Film,12
+2025-07,Castlemere,Audiobook,Fiction,6
+2025-07,Castlemere,Audiobook,Non-fiction,3
+2025-07,Castlemere,Book,Children,12
+2025-07,Castlemere,Book,Fiction,25
+2025-07,Castlemere,Book,Non-fiction,26
+2025-07,Castlemere,Book,Reference,11
+2025-07,Castlemere,DVD,Children,4
+2025-07,Castlemere,DVD,Film,19
+2025-07,Dunmore,Audiobook,Fiction,4
+2025-07,Dunmore,Audiobook,Non-fiction,2
+2025-07,Dunmore,Book,Children,5
+2025-07,Dunmore,Book,Fiction,12
+2025-07,Dunmore,Book,Non-fiction,17
+2025-07,Dunmore,Book,Reference,3
+2025-07,Dunmore,DVD,Film,8
+2025-07,Elmstead,Audiobook,Fiction,9
+2025-07,Elmstead,Audiobook,Non-fiction,4
+2025-07,Elmstead,Book,Children,5
+2025-07,Elmstead,Book,Fiction,23
+2025-07,Elmstead,Book,Non-fiction,23
+2025-07,Elmstead,Book,Reference,12
+2025-07,Elmstead,DVD,Children,1
+2025-07,Elmstead,DVD,Film,18
+2025-07,Fairholme,Audiobook,Fiction,6
+2025-07,Fairholme,Audiobook,Non-fiction,3
+2025-07,Fairholme,Book,Children,5
+2025-07,Fairholme,Book,Fiction,19
+2025-07,Fairholme,Book,Non-fiction,18
+2025-07,Fairholme,Book,Reference,6
+2025-07,Fairholme,DVD,Children,1
+2025-07,Fairholme,DVD,Film,12
+2025-07,Greystone,Audiobook,Fiction,4
+2025-07,Greystone,Book,Children,14
+2025-07,Greystone,Book,Fiction,17
+2025-07,Greystone,Book,Non-fiction,17
+2025-07,Greystone,Book,Reference,8
+2025-07,Greystone,DVD,Children,1
+2025-07,Greystone,DVD,Film,15
+2025-07,Harlow Green,Audiobook,Fiction,3
+2025-07,Harlow Green,Audiobook,Non-fiction,2
+2025-07,Harlow Green,Book,Children,8
+2025-07,Harlow Green,Book,Fiction,19
+2025-07,Harlow Green,Book,Non-fiction,11
+2025-07,Harlow Green,Book,Reference,6
+2025-07,Harlow Green,DVD,Children,2
+2025-07,Harlow Green,DVD,Film,12
+2025-08,Abbeygate,Audiobook,Fiction,5
+2025-08,Abbeygate,Audiobook,Non-fiction,8
+2025-08,Abbeygate,Book,Children,22
+2025-08,Abbeygate,Book,Fiction,35
+2025-08,Abbeygate,Book,Non-fiction,38
+2025-08,Abbeygate,Book,Reference,6
+2025-08,Abbeygate,DVD,Children,4
+2025-08,Abbeygate,DVD,Film,14
+2025-08,Brookfield,Audiobook,Fiction,5
+2025-08,Brookfield,Audiobook,Non-fiction,2
+2025-08,Brookfield,Book,Children,7
+2025-08,Brookfield,Book,Fiction,17
+2025-08,Brookfield,Book,Non-fiction,14
+2025-08,Brookfield,Book,Reference,4
+2025-08,Brookfield,DVD,Children,3
+2025-08,Brookfield,DVD,Film,7
+2025-08,Castlemere,Audiobook,Fiction,9
+2025-08,Castlemere,Audiobook,Non-fiction,2
+2025-08,Castlemere,Book,Children,14
+2025-08,Castlemere,Book,Fiction,41
+2025-08,Castlemere,Book,Non-fiction,28
+2025-08,Castlemere,Book,Reference,11
+2025-08,Castlemere,DVD,Children,5
+2025-08,Castlemere,DVD,Film,22
+2025-08,Dunmore,Audiobook,Fiction,7
+2025-08,Dunmore,Audiobook,Non-fiction,2
+2025-08,Dunmore,Book,Children,4
+2025-08,Dunmore,Book,Fiction,13
+2025-08,Dunmore,Book,Non-fiction,13
+2025-08,Dunmore,Book,Reference,6
+2025-08,Dunmore,DVD,Children,1
+2025-08,Dunmore,DVD,Film,16
+2025-08,Elmstead,Audiobook,Fiction,3
+2025-08,Elmstead,Audiobook,Non-fiction,4
+2025-08,Elmstead,Book,Children,13
+2025-08,Elmstead,Book,Fiction,30
+2025-08,Elmstead,Book,Non-fiction,19
+2025-08,Elmstead,Book,Reference,14
+2025-08,Elmstead,DVD,Children,2
+2025-08,Elmstead,DVD,Film,19
+2025-08,Fairholme,Audiobook,Fiction,7
+2025-08,Fairholme,Audiobook,Non-fiction,4
+2025-08,Fairholme,Book,Children,4
+2025-08,Fairholme,Book,Fiction,29
+2025-08,Fairholme,Book,Non-fiction,13
+2025-08,Fairholme,Book,Reference,4
+2025-08,Fairholme,DVD,Children,2
+2025-08,Fairholme,DVD,Film,7
+2025-08,Greystone,Audiobook,Fiction,6
+2025-08,Greystone,Audiobook,Non-fiction,3
+2025-08,Greystone,Book,Children,12
+2025-08,Greystone,Book,Fiction,21
+2025-08,Greystone,Book,Non-fiction,22
+2025-08,Greystone,Book,Reference,8
+2025-08,Greystone,DVD,Children,2
+2025-08,Greystone,DVD,Film,18
+2025-08,Harlow Green,Audiobook,Fiction,1
+2025-08,Harlow Green,Audiobook,Non-fiction,2
+2025-08,Harlow Green,Book,Children,6
+2025-08,Harlow Green,Book,Fiction,15
+2025-08,Harlow Green,Book,Non-fiction,19
+2025-08,Harlow Green,DVD,Film,6
+2025-09,Abbeygate,Audiobook,Fiction,4
+2025-09,Abbeygate,Audiobook,Non-fiction,6
+2025-09,Abbeygate,Book,Children,8
+2025-09,Abbeygate,Book,Fiction,15
+2025-09,Abbeygate,Book,Non-fiction,21
+2025-09,Abbeygate,Book,Reference,3
+2025-09,Abbeygate,DVD,Children,2
+2025-09,Abbeygate,DVD,Film,19
+2025-09,Brookfield,Audiobook,Fiction,3
+2025-09,Brookfield,Audiobook,Non-fiction,2
+2025-09,Brookfield,Book,Children,10
+2025-09,Brookfield,Book,Fiction,11
+2025-09,Brookfield,Book,Non-fiction,10
+2025-09,Brookfield,Book,Reference,2
+2025-09,Brookfield,DVD,Children,2
+2025-09,Brookfield,DVD,Film,6
+2025-09,Castlemere,Audiobook,Fiction,3
+2025-09,Castlemere,Audiobook,Non-fiction,3
+2025-09,Castlemere,Book,Children,20
+2025-09,Castlemere,Book,Fiction,22
+2025-09,Castlemere,Book,Non-fiction,21
+2025-09,Castlemere,Book,Reference,4
+2025-09,Castlemere,DVD,Children,3
+2025-09,Castlemere,DVD,Film,13
+2025-09,Dunmore,Audiobook,Fiction,3
+2025-09,Dunmore,Audiobook,Non-fiction,2
+2025-09,Dunmore,Book,Children,3
+2025-09,Dunmore,Book,Fiction,14
+2025-09,Dunmore,Book,Non-fiction,10
+2025-09,Dunmore,Book,Reference,3
+2025-09,Dunmore,DVD,Children,1
+2025-09,Dunmore,DVD,Film,9
+2025-09,Elmstead,Audiobook,Fiction,8
+2025-09,Elmstead,Audiobook,Non-fiction,2
+2025-09,Elmstead,Book,Children,9
+2025-09,Elmstead,Book,Fiction,12
+2025-09,Elmstead,Book,Non-fiction,18
+2025-09,Elmstead,Book,Reference,6
+2025-09,Elmstead,DVD,Children,1
+2025-09,Elmstead,DVD,Film,15
+2025-09,Fairholme,Audiobook,Fiction,3
+2025-09,Fairholme,Book,Children,6
+2025-09,Fairholme,Book,Fiction,13
+2025-09,Fairholme,Book,Non-fiction,17
+2025-09,Fairholme,Book,Reference,4
+2025-09,Fairholme,DVD,Children,2
+2025-09,Fairholme,DVD,Film,10
+2025-09,Greystone,Audiobook,Fiction,4
+2025-09,Greystone,Audiobook,Non-fiction,2
+2025-09,Greystone,Book,Children,9
+2025-09,Greystone,Book,Fiction,8
+2025-09,Greystone,Book,Non-fiction,11
+2025-09,Greystone,Book,Reference,3
+2025-09,Greystone,DVD,Children,2
+2025-09,Greystone,DVD,Film,8
+2025-09,Harlow Green,Audiobook,Fiction,1
+2025-09,Harlow Green,Book,Children,4
+2025-09,Harlow Green,Book,Fiction,8
+2025-09,Harlow Green,Book,Non-fiction,9
+2025-09,Harlow Green,Book,Reference,6
+2025-09,Harlow Green,DVD,Children,1
+2025-09,Harlow Green,DVD,Film,8
+2025-10,Abbeygate,Audiobook,Fiction,6
+2025-10,Abbeygate,Audiobook,Non-fiction,5
+2025-10,Abbeygate,Book,Children,10
+2025-10,Abbeygate,Book,Fiction,23
+2025-10,Abbeygate,Book,Non-fiction,19
+2025-10,Abbeygate,Book,Reference,8
+2025-10,Abbeygate,DVD,Film,9
+2025-10,Brookfield,Audiobook,Fiction,2
+2025-10,Brookfield,Audiobook,Non-fiction,4
+2025-10,Brookfield,Book,Children,5
+2025-10,Brookfield,Book,Fiction,17
+2025-10,Brookfield,Book,Non-fiction,13
+2025-10,Brookfield,Book,Reference,4
+2025-10,Brookfield,DVD,Children,2
+2025-10,Brookfield,DVD,Film,6
+2025-10,Castlemere,Audiobook,Fiction,3
+2025-10,Castlemere,Audiobook,Non-fiction,2
+2025-10,Castlemere,Book,Children,12
+2025-10,Castlemere,Book,Fiction,15
+2025-10,Castlemere,Book,Non-fiction,21
+2025-10,Castlemere,Book,Reference,10
+2025-10,Castlemere,DVD,Children,4
+2025-10,Castlemere,DVD,Film,13
+2025-10,Dunmore,Audiobook,Fiction,2
+2025-10,Dunmore,Audiobook,Non-fiction,1
+2025-10,Dunmore,Book,Children,3
+2025-10,Dunmore,Book,Fiction,7
+2025-10,Dunmore,Book,Non-fiction,15
+2025-10,Dunmore,Book,Reference,2
+2025-10,Dunmore,DVD,Film,9
+2025-10,Elmstead,Audiobook,Fiction,6
+2025-10,Elmstead,Book,Children,3
+2025-10,Elmstead,Book,Fiction,20
+2025-10,Elmstead,Book,Non-fiction,18
+2025-10,Elmstead,Book,Reference,5
+2025-10,Elmstead,DVD,Children,6
+2025-10,Elmstead,DVD,Film,8
+2025-10,Fairholme,Audiobook,Fiction,2
+2025-10,Fairholme,Book,Children,6
+2025-10,Fairholme,Book,Fiction,11
+2025-10,Fairholme,Book,Non-fiction,16
+2025-10,Fairholme,Book,Reference,5
+2025-10,Fairholme,DVD,Film,6
+2025-10,Greystone,Audiobook,Fiction,2
+2025-10,Greystone,Audiobook,Non-fiction,1
+2025-10,Greystone,Book,Children,7
+2025-10,Greystone,Book,Fiction,11
+2025-10,Greystone,Book,Non-fiction,16
+2025-10,Greystone,Book,Reference,6
+2025-10,Greystone,DVD,Children,1
+2025-10,Greystone,DVD,Film,10
+2025-10,Harlow Green,Audiobook,Fiction,2
+2025-10,Harlow Green,Audiobook,Non-fiction,1
+2025-10,Harlow Green,Book,Children,6
+2025-10,Harlow Green,Book,Fiction,11
+2025-10,Harlow Green,Book,Non-fiction,10
+2025-10,Harlow Green,DVD,Film,8
+2025-11,Abbeygate,Audiobook,Fiction,5
+2025-11,Abbeygate,Audiobook,Non-fiction,6
+2025-11,Abbeygate,Book,Children,11
+2025-11,Abbeygate,Book,Fiction,22
+2025-11,Abbeygate,Book,Non-fiction,20
+2025-11,Abbeygate,Book,Reference,10
+2025-11,Abbeygate,DVD,Children,3
+2025-11,Abbeygate,DVD,Film,10
+2025-11,Brookfield,Audiobook,Fiction,3
+2025-11,Brookfield,Audiobook,Non-fiction,6
+2025-11,Brookfield,Book,Children,9
+2025-11,Brookfield,Book,Fiction,11
+2025-11,Brookfield,Book,Non-fiction,10
+2025-11,Brookfield,Book,Reference,5
+2025-11,Brookfield,DVD,Children,2
+2025-11,Brookfield,DVD,Film,9
+2025-11,Castlemere,Audiobook,Fiction,4
+2025-11,Castlemere,Audiobook,Non-fiction,3
+2025-11,Castlemere,Book,Children,11
+2025-11,Castlemere,Book,Fiction,19
+2025-11,Castlemere,Book,Non-fiction,23
+2025-11,Castlemere,Book,Reference,6
+2025-11,Castlemere,DVD,Children,1
+2025-11,Castlemere,DVD,Film,16
+2025-11,Dunmore,Audiobook,Fiction,4
+2025-11,Dunmore,Book,Children,2
+2025-11,Dunmore,Book,Fiction,11
+2025-11,Dunmore,Book,Non-fiction,9
+2025-11,Dunmore,Book,Reference,4
+2025-11,Dunmore,DVD,Children,1
+2025-11,Dunmore,DVD,Film,10
+2025-11,Elmstead,Audiobook,Fiction,2
+2025-11,Elmstead,Audiobook,Non-fiction,3
+2025-11,Elmstead,Book,Children,7
+2025-11,Elmstead,Book,Fiction,21
+2025-11,Elmstead,Book,Non-fiction,9
+2025-11,Elmstead,Book,Reference,4
+2025-11,Elmstead,DVD,Children,2
+2025-11,Elmstead,DVD,Film,14
+2025-11,Fairholme,Audiobook,Fiction,2
+2025-11,Fairholme,Audiobook,Non-fiction,2
+2025-11,Fairholme,Book,Children,8
+2025-11,Fairholme,Book,Fiction,11
+2025-11,Fairholme,Book,Non-fiction,10
+2025-11,Fairholme,Book,Reference,3
+2025-11,Fairholme,DVD,Children,5
+2025-11,Fairholme,DVD,Film,4
+2025-11,Greystone,Audiobook,Fiction,2
+2025-11,Greystone,Audiobook,Non-fiction,2
+2025-11,Greystone,Book,Children,5
+2025-11,Greystone,Book,Fiction,19
+2025-11,Greystone,Book,Non-fiction,15
+2025-11,Greystone,DVD,Children,4
+2025-11,Greystone,DVD,Film,5
+2025-11,Harlow Green,Book,Children,5
+2025-11,Harlow Green,Book,Fiction,5
+2025-11,Harlow Green,Book,Non-fiction,6
+2025-11,Harlow Green,Book,Reference,2
+2025-11,Harlow Green,DVD,Film,1
+2025-12,Abbeygate,Audiobook,Fiction,5
+2025-12,Abbeygate,Audiobook,Non-fiction,3
+2025-12,Abbeygate,Book,Children,6
+2025-12,Abbeygate,Book,Fiction,13
+2025-12,Abbeygate,Book,Non-fiction,10
+2025-12,Abbeygate,Book,Reference,6
+2025-12,Abbeygate,DVD,Children,1
+2025-12,Abbeygate,DVD,Film,17
+2025-12,Brookfield,Audiobook,Fiction,2
+2025-12,Brookfield,Audiobook,Non-fiction,3
+2025-12,Brookfield,Book,Children,3
+2025-12,Brookfield,Book,Fiction,8
+2025-12,Brookfield,Book,Non-fiction,12
+2025-12,Brookfield,Book,Reference,3
+2025-12,Brookfield,DVD,Children,2
+2025-12,Brookfield,DVD,Film,11
+2025-12,Castlemere,Audiobook,Fiction,1
+2025-12,Castlemere,Audiobook,Non-fiction,3
+2025-12,Castlemere,Book,Children,4
+2025-12,Castlemere,Book,Fiction,14
+2025-12,Castlemere,Book,Non-fiction,13
+2025-12,Castlemere,Book,Reference,3
+2025-12,Castlemere,DVD,Children,2
+2025-12,Castlemere,DVD,Film,13
+2025-12,Dunmore,Audiobook,Fiction,4
+2025-12,Dunmore,Book,Children,3
+2025-12,Dunmore,Book,Fiction,10
+2025-12,Dunmore,Book,Non-fiction,11
+2025-12,Dunmore,Book,Reference,3
+2025-12,Dunmore,DVD,Film,2
+2025-12,Elmstead,Audiobook,Fiction,6
+2025-12,Elmstead,Audiobook,Non-fiction,1
+2025-12,Elmstead,Book,Children,5
+2025-12,Elmstead,Book,Fiction,14
+2025-12,Elmstead,Book,Non-fiction,12
+2025-12,Elmstead,Book,Reference,5
+2025-12,Elmstead,DVD,Film,13
+2025-12,Fairholme,Audiobook,Fiction,2
+2025-12,Fairholme,Book,Children,4
+2025-12,Fairholme,Book,Fiction,15
+2025-12,Fairholme,Book,Non-fiction,10
+2025-12,Fairholme,Book,Reference,4
+2025-12,Fairholme,DVD,Film,5
+2025-12,Greystone,Audiobook,Fiction,2
+2025-12,Greystone,Audiobook,Non-fiction,2
+2025-12,Greystone,Book,Children,5
+2025-12,Greystone,Book,Fiction,8
+2025-12,Greystone,Book,Non-fiction,14
+2025-12,Greystone,Book,Reference,4
+2025-12,Greystone,DVD,Children,2
+2025-12,Greystone,DVD,Film,11
+2025-12,Harlow Green,Audiobook,Fiction,2
+2025-12,Harlow Green,Book,Children,7
+2025-12,Harlow Green,Book,Fiction,5
+2025-12,Harlow Green,Book,Non-fiction,3
+2025-12,Harlow Green,Book,Reference,2
+2025-12,Harlow Green,DVD,Film,4

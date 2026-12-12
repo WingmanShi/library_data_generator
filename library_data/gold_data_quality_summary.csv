@@ -1,0 +1,9 @@
+issue_type,record_count,source_area,impact_on_analysis
+Valid,5889,Loan records,Included in main performance KPIs
+Requires investigation,111,Loan records,Excluded from main performance KPIs but retained in detail
+Valid,5226,Fine records,Included in recorded fine totals
+Missing,765,Fine records,Excluded from fine totals; not treated as zero
+Negative amount,6,Fine records,Excluded from fine totals
+Above expected limit,3,Fine records,Excluded from fine totals
+Unmatched member reference,60,Member records,Member details unavailable; borrowing retained under Unknown
+Unmatched item reference,30,Item records,Item details unavailable; borrowing retained under Unknown
