@@ -66,7 +66,7 @@ library_data_generator/
 │   ├── silver/                       # cleaned and deduplicated data
 │   └── gold/                         # five business-ready tables used in Tableau
 └── tableau/
-    └── library_dashboard.twbx        # four dashboards, one per business question
+    └── all dashboard.twbx        # four dashboards, one per business question
 ```
 
 When the notebook runs in Colab, it writes its output to `data/bronze`, `data/silver` and `data/gold`. The CSV files in `library_data/` are the exported copies of those folders.
