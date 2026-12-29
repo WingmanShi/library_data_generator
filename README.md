@@ -34,12 +34,12 @@ The pipeline follows a three-layer architecture:
 - [x] Postcode quality checks
 - [x] Loan period validation
 - [x] Fine validation
-- [ ] Resolve classification mapping issues
-- [ ] Investigate fine mismatches
-- [ ] Implement Bronze layer
-- [ ] Implement Silver layer
-- [ ] Implement Gold layer
-- [ ] Develop Tableau dashboard
+- [x] Resolve classification mapping issues
+- [x] Investigate fine mismatches
+- [x] Implement Bronze layer
+- [x] Implement Silver layer
+- [x] Implement Gold layer
+- [x] Develop Tableau dashboard
 - [ ] Complete documentation and testing
 
 ## Tools and Technologies
@@ -55,16 +55,36 @@ The pipeline follows a three-layer architecture:
 ```text
 library_data_generator/
 │
-├── library_data_generator.ipynb
+├── library_data_generator.ipynb      # full pipeline: Bronze, Silver, Gold and tests
 ├── README.md
+├── LICENSE
 ├── docs/
-│   └── test_log.md
-├── data/
-│   ├── bronze/
-│   ├── silver/
-│   └── gold/
-└── tests/
+│   ├── test_log.md                   # manual test log
+│   └── ai_log.md                     # record of AI use
+├── library_data/
+│   ├── bronze/                       # raw data with load information
+│   ├── silver/                       # cleaned and deduplicated data
+│   └── gold/                         # five business-ready tables used in Tableau
+└── tableau/
+    └── library_dashboard.twbx        # four dashboards, one per business question
 ```
+
+When the notebook runs in Colab, it writes its output to `data/bronze`, `data/silver` and `data/gold`. The CSV files in `library_data/` are the exported copies of those folders.
+
+## How to Run
+
+1. Open `library_data_generator.ipynb` in Google Colab.
+2. Select Runtime > Run all and enter the student ID when asked.
+3. The last cell downloads a ZIP file containing the Bronze, Silver and Gold tables.
+
+## Dashboard
+
+| Business question | Dashboard | Gold table |
+|---|---|---|
+| 1. Monthly borrowing demand | Monthly Borrowing Demand | `gold_monthly_branch_performance` |
+| 2. Borrowing by member group | Member Borrowing Behaviour | `gold_member_borrowing_analysis` |
+| 3. Overdue returns and fines | Overdue Returns and Fines | `gold_loan_return_performance` |
+| 4. Reliability of the metrics | Data Quality and Reliability | `gold_data_quality_summary` |
 
 ## Data Privacy
 
