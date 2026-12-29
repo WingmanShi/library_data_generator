@@ -261,7 +261,7 @@ loan_month,branch_name,item_type,returned_loans,overdue_loans,valid_fine_records
 2025-11,Greystone,Book,38,10,38,11.4,0.2631578947368421
 2025-11,Greystone,DVD,9,0,7,0.0,0.0
 2025-11,Harlow Green,Book,16,3,15,4.199999999999999,0.1875
-2025-11,Harlow Green,DVD,1,0,0,0.0,0.0
+2025-11,Harlow Green,DVD,1,0,0,,0.0
 2025-12,Abbeygate,Audiobook,4,0,4,0.0,0.0
 2025-12,Abbeygate,Book,18,1,14,2.8,0.05555555555555555
 2025-12,Abbeygate,DVD,8,1,6,10.0,0.125
