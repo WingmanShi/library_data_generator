@@ -93,6 +93,9 @@ Missing and invalid fine values were not automatically converted to zero. Only v
 - Records requiring investigation: 111.
 - Unmatched member reference records: 60.
 - Unmatched item reference records: 30.
+- Return date before loan date: 12.
+- Fine anomalies (6 negative, 3 above the expected limit): 9.
+- Check: 60 + 30 + 12 + 9 = 111.
 
 Records requiring investigation were retained for data quality reporting but excluded from the main performance KPIs.
 
@@ -139,7 +142,7 @@ Records requiring investigation were retained for data quality reporting but exc
   - `gold_monthly_branch_performance.csv` – 722 records summarising monthly borrowing by branch, item type and category.
   - `gold_member_borrowing_analysis.csv` – 6 records summarising borrowing by member age band and membership type.
   - `gold_loan_return_performance.csv` – 287 records summarising return performance and fine information.
-  - `gold_data_quality_summary.csv` – 8 records summarising data quality issues and validation results.
+  - `gold_data_quality_summary.csv` – 9 records summarising data quality issues and validation results.
 
 - Retained all 6,000 loan records in the Gold detail table, including records requiring investigation.
 - Excluded loans marked `Requires investigation` from the main performance KPIs while retaining them for data quality reporting.
@@ -167,7 +170,10 @@ The following tests were carried out in the Colab notebook after the Bronze, Sil
 | Test 7 | Monthly branch performance reconciliation | Monthly summary loan totals should match eligible Gold loan detail records. | Both totals were 5,889. | Pass |
 | Test 8 | Member borrowing reconciliation | Member summary loan totals should match eligible Gold loan detail records. | Both totals were 5,889. | Pass |
 | Test 9 | Data quality summary reconciliation | Quality summary counts should match quality flags and reference checks in Gold loan detail. | Loan quality, fine quality and unmatched member/item reference counts were checked and reconciled. | Pass |
-| Test 10 | Content-based idempotency check | Hashes of all five Gold tables should remain identical after a fresh pipeline rerun. | A baseline was captured, but the post-rerun SHA256 hash comparison has not been confirmed. | Pending |
+| Test 10 | Content-based idempotency check | Hashes of all five Gold tables should remain identical after a full pipeline rerun. | The SHA256 hashes of all five Gold CSV files were identical after a full rerun. | Pass |
+| Test 11 | Data quality summary completeness | The individual issues should add up to the 111 loans requiring investigation. | The first version gave 60 + 30 + 9 = 99, because 12 loans with a return date before the loan date were missing. After the fix: 60 + 30 + 12 + 9 = 111. | Pass after fix |
+| Test 12 | Dashboard overdue rate | Branch rates in Tableau should equal overdue loans divided by returned loans, and should be below 100%. | The first chart used `SUM(overdue_rate)` and showed values up to about 7. After the fix, rates range from 14.5% to 18.9%, with 16.2% overall. | Pass after fix |
+| Test 13 | Dashboard fines | The fines chart should show amounts in pounds. | The first chart used `valid_fine_records` (a count). After the fix it uses `total_recorded_fines`, which totals £1,559.20. | Pass after fix |
 
 ### 4.2 Overall Validation Summary
 
@@ -185,6 +191,7 @@ The following tests were carried out in the Colab notebook after the Bronze, Sil
 | Above expected fine limit | 3 |
 | Unmatched member reference records | 60 |
 | Unmatched item reference records | 30 |
+| Return date before loan date | 12 |
 
 ### 4.3 KPI Validation Results
 
@@ -200,17 +207,40 @@ The return, monthly branch and member borrowing summary tables were reconciled a
 
 ### 4.4 Testing Notes and Limitations
 
-- Test 2 confirmed consistent row counts on a repeated run, but did not prove that every output value remained identical.
+- Test 2 confirmed consistent row counts on a repeated run. Test 10 then confirmed that the content of all five Gold tables was also identical.
 - Test 4 is marked Partial because the checks covered the main layer counts and quality results, rather than every possible validation condition.
-- Test 10 remains Pending until the post-rerun SHA256 hashes are compared with the captured baseline hashes.
 - Loans marked `Requires investigation` are retained in Gold detail but excluded from the main performance KPIs.
 - Missing return dates represent loans with an unknown return outcome and are not automatically treated as overdue.
 - Missing fine values are not automatically treated as zero.
+
+### 4.5 Issues Found During Dashboard Review
+
+These issues were found in an AI-assisted review of the Tableau workbook and Gold layer (see `docs/ai_log.md`).
+
+**Issue A: overdue rate by branch was calculated incorrectly (Test 12)**
+
+- **What was checked:** the values on the axis of the Overdue Rate by Branch chart.
+- **What it showed:** the axis went up to about 7, which is impossible for a rate. The chart added up the pre-calculated monthly rates.
+- **Change made:** a Tableau calculated field, `SUM([overdue_loans]) / SUM([returned_loans])`.
+- **Effect:** Harlow Green moved from 7th to 2nd highest (18.3%). Castlemere stayed highest (18.9%).
+
+**Issue B: 12 loans were missing from the data quality summary (Test 11)**
+
+- **What was checked:** whether the separate issue counts add up to the 111 excluded loans.
+- **What it showed:** the total was 99. The 12 loans with a return date before the loan date had no row in the table.
+- **Change made:** added the row `Return date before loan date` in notebook section 5.11, and updated the expected row count in the tests from 8 to 9.
+
+**Issue C: wrong description of excluded loans**
+
+- **What was checked:** the `impact_on_analysis` text against the KPI rules.
+- **What it showed:** unmatched records were described as "retained under Unknown", but they are excluded from the main KPIs. Negative and above-limit fines were described as excluded from fine totals only.
+- **Change made:** corrected the text in section 5.11 and exported the Gold tables again.
 
 ---
 
 ## 5. Outstanding Actions
 
-- [ ] Complete the post-rerun SHA256 comparison for all five Gold tables (Test 10).
-- [ ] Update this test log with the final Test 10 result.
-- [ ] Complete the final documentation review before Tableau dashboard development.
+- [x] Complete the post-rerun SHA256 comparison for all five Gold tables (Test 10).
+- [x] Update this test log with the final Test 10 result.
+- [x] Develop and review the Tableau dashboards.
+- [ ] Complete the final documentation review.
